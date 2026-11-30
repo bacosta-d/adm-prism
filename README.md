@@ -8,6 +8,8 @@
 - 产物：`app/build/outputs/apk/release/app-release.apk`，工程根目录另存 `ADM-PRISM-9.0.apk`（约 1.8 MB，R8 + dev 签名）
 - 语言：中英双语（跟随系统 / English / 中文）
 
+![ADM 9.0-prism 下载页](docs/screenshot.png)
+
 ## 目录结构
 
 ```
