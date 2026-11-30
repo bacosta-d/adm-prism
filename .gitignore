@@ -1,0 +1,18 @@
+# Gradle / build
+.gradle/
+.kotlin/
+build/
+*/build/
+
+# 本机配置与签名
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# 产物
+*.apk
+*.aab
+*.log
+backups/
+.idea/
