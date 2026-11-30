@@ -13,7 +13,7 @@ dependencyResolutionManagement {
         google(); mavenCentral()
     }
 }
-rootProject.name = "adm-coui"
+rootProject.name = "adm-prism"
 include(":app")
 
 // prism 设计系统的库模块（源码快照，原工程在 /workspace/prism-compose）
